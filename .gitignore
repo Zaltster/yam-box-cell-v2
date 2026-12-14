@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+.DS_Store
+
+*.log
+*.pid
+supervisor_status.json
+
+flow/live_*
+aligned_cache.npz
